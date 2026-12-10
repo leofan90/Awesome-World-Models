@@ -1193,6 +1193,7 @@ Agent, and World Models for Reasoning and Planning (LAW)`**. [[Paper](https://ar
 
 ---
 ## World Models for Visual Understanding
+* **Spatial Harness**: "Spatial Harness: Grounding Spatial Reasoning in Executable World States with Physics Engines", **`NeurIPS 2026`**. [[Paper](https://arxiv.org/abs/2611.11344)] [[Website](https://spatial-harness.github.io/)] [[Code](https://github.com/tmlr-group/Spatial-Harness)]
 * **Spatial-Interactor**: "Spatial-Interactor: Learning Spatial Reasoning through Interaction with the Observable Physical World", **`arxiv 2026.09`**. [[Paper](https://arxiv.org/abs/2609.23038)] [[Website](https://zju-omniai.github.io/Spatial-Interactor/)] [[Code](https://github.com/ZJU-OmniAI/Spatial-Interactor)]
 * "Thinking with Imagination: Agentic Visual Spatial Reasoning with World Simulators", **`arxiv 2026.06`**. [[Paper](https://arxiv.org/abs/2606.06476)]
 * "Do LLMs Build World Models From Text? A Multilingual Diagnostic of Spatial Reasoning", **`arxiv 2026.05`**. [[Paper](https://arxiv.org/abs/2605.28277)] 
