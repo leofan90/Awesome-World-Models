@@ -832,6 +832,7 @@ Agent, and World Models for Reasoning and Planning (LAW)`**. [[Paper](https://ar
 * "Reinforced Planning with Latent World Models", **`arxiv 2026.08`**. [[Paper](https://arxiv.org/abs/2608.18669)]
 * "GigaBrain-WBC-0.5: A Behavior World Model for Robust Whole-Body Control with Environment Interaction", **`arxiv 2026.08`**. [[Paper](https://arxiv.org/abs/2608.18234)]
 * "Hydra-0: Action Flow for Generalist World Modeling and Control", **`arxiv 2026.08`**. [[Paper](https://arxiv.org/abs/2608.18077)]
+* **ContactFlow**: "ContactFlow: A video action conditioning that transfers across embodiments", **`arxiv 2026.07`**. [[Paper](https://arxiv.org/abs/2607.26579)] [[Website](https://contactflow.lol)]
 * **QuantWAMs**: "QuantWAMs: Calibrating at the Right Granularity for World Action Models", **`arxiv 2026.07`**. [[Paper](https://arxiv.org/abs/2607.28405)]
 * **TacWAM**: "TacWAM: Anchor-Guided World Action Model with Mechanics-Aware Tactile Prediction", **`arxiv 2026.07`**. [[Paper](https://arxiv.org/abs/2607.28391)]
 * **EgoGenesis**: "EgoGenesis: Egocentric World-Action Modeling with Online Anchored Projective Memory and Action-3D RoPE", **`arxiv 2026.07`**. [[Paper](https://arxiv.org/abs/2607.28243)]
