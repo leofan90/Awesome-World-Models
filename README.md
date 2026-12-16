@@ -1153,6 +1153,7 @@ Agent, and World Models for Reasoning and Planning (LAW)`**. [[Paper](https://ar
 
 ---
 ## World Models for VLA
+* **WM4VLA**: "Real-Time VLAs with World Model Foresight", **`AAAI 2027`**. [[Paper](https://arxiv.org/abs/2612.17132)] [[Website](https://wm4vla.github.io/)] [[Code](https://github.com/ky-ji/WM4VLA)]
 * **WISE**: "WISE: World-model-guided Imagination Scheduling for Efficient Post-training of Vision-Language-Action Models", **`arxiv 2026.09`**. [[Paper](https://arxiv.org/abs/2609.03681)]
 * "CheckVLA: Execution-Time Verification with Action-Conditioned World Model for Long-Horizon Mobile Manipulation", **`arxiv 2026.07`**. [[Paper](https://arxiv.org/abs/2607.26789)]
 * **World Pilot**: "World Pilot: Steering Vision-Language-Action Models with World-Action Priors", **`arxiv 2026.06`**. [[Paper](https://arxiv.org/abs/2606.12403)]
