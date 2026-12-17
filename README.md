@@ -140,6 +140,7 @@ Maintainers can use the [arXiv candidate pipeline](docs/arxiv-pipeline.md) to di
 
 ---
 ## Datasets & Benchmarks & Evaluation
+* **RoadData.AI Future-Frame Evaluation Windows**: fixed evaluation windows cut from real dashcam drives through New York City, by day in the rain and at night; a model sees 10 real frames and predicts the frames about 0.03 s, 0.5 s and 1 s later, with a scoring script and two simple baselines. [[Dataset](https://huggingface.co/datasets/roaddata-ai/world-model-eval-windows)] [[Website](https://catalog.roaddata.ai/continuous-driving/?utm_source=github&utm_medium=repo&utm_campaign=awesome-world-models)]
 * **WorldMemBench**: "WorldMemBench: A Comprehensive Benchmark for Memory of Video World Models", **`arxiv 2026.10`**. [[Paper](https://arxiv.org/abs/2610.19063)] [[Website](https://zju-real.github.io/WorldMemBench/)] [[Code](https://github.com/ZJU-REAL/WorldMemBench)]
 * **NavSafe-∞**: "NavSafe-∞: Benchmarking Closed-Loop Driving Safety in Photorealistic Environments", **`arxiv 2026.09`**. [[Paper](https://arxiv.org/abs/2609.26618)] [[Website](https://navsafe-vail.github.io/)] [[Code](https://github.com/VAIL-UCLA/NavSafe-infty)]
 * **VeriPhy**: "VeriPhy: Agentic Physical Reasoning for World Model Evaluation and Refinement", **`arxiv 2026.09`**. [[Paper](https://arxiv.org/abs/2609.03153)]
