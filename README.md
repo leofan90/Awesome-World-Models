@@ -418,7 +418,7 @@ Generation via World Model", **`arxiv 2025.05`**. [[Paper](https://arxiv.org/abs
 * **MultiWorld**: "MultiWorld: Scalable Multi-Agent Multi-View Video World Models", **`arxiv 2026.04`**. [[Paper](https://arxiv.org/abs/2604.18564)] [[Website](https://multi-world.github.io/)] 
 * "Learning Ad Hoc Network Dynamics via Graph-Structured World Models", **`arxiv 2026.04`**. [[Paper](https://arxiv.org/abs/2604.14811)] 
 * "Do LLMs Build Spatial World Models? Evidence from Grid-World Maze Tasks", **`arxiv 2026.04`**. [[Paper](https://arxiv.org/abs/2604.10690)] 
-* "Zero-shot World Models Are Developmentally Efficient Learners", **`arxiv 2026.04`**. [[Paper](https://arxiv.org/abs/2604.10333)] 
+* "Zero-shot World Models Are Developmentally Efficient Learners", **`arxiv 2026.04`**. [[Paper](https://arxiv.org/abs/2604.10333)] [[Code](https://github.com/awwkl/ZWM)]
 * **WorldMAP**: "WorldMAP: Bootstrapping Vision-Language Navigation Trajectory Prediction with Generative World Models", **`arxiv 2026.04`**. [[Paper](https://arxiv.org/abs/2604.07957)] 
 * "CausalVAE as a Plug-in for World Models: Towards Reliable Counterfactual Dynamics", **`arxiv 2026.04`**. [[Paper](https://arxiv.org/abs/2604.07712)] 
 * **INSPATIO-WORLD**: "INSPATIO-WORLD: A Real-Time 4D World Simulator via Spatiotemporal Autoregressive Modeling", **`arxiv 2026.04`**. [[Paper](https://arxiv.org/abs/2604.07209)] 
