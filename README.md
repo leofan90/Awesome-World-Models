@@ -141,6 +141,7 @@ Maintainers can use the [arXiv candidate pipeline](docs/arxiv-pipeline.md) to di
 ---
 ## Datasets & Benchmarks & Evaluation
 * **WorldMemBench**: "WorldMemBench: A Comprehensive Benchmark for Memory of Video World Models", **`arxiv 2026.10`**. [[Paper](https://arxiv.org/abs/2610.19063)] [[Website](https://zju-real.github.io/WorldMemBench/)] [[Code](https://github.com/ZJU-REAL/WorldMemBench)]
+* **Simulusion**: "Simulusion: A Modular PyTorch Library for World Models": Dreamer, PlaNet, IRIS, DIAMOND, Genie and LeWorldModel behind one API, with pretrained checkpoints and a reproduction table that compares its runs with each paper's scores and protocol. [[Website](https://www.simulusion.co/docs)] [[Code](https://github.com/ParamThakkar123/simulusion)] [[Models](https://huggingface.co/collections/simillusion/simulusion-demo-models-6ae0419992e0177bc1695362)]
 * **NavSafe-∞**: "NavSafe-∞: Benchmarking Closed-Loop Driving Safety in Photorealistic Environments", **`arxiv 2026.09`**. [[Paper](https://arxiv.org/abs/2609.26618)] [[Website](https://navsafe-vail.github.io/)] [[Code](https://github.com/VAIL-UCLA/NavSafe-infty)]
 * **VeriPhy**: "VeriPhy: Agentic Physical Reasoning for World Model Evaluation and Refinement", **`arxiv 2026.09`**. [[Paper](https://arxiv.org/abs/2609.03153)]
 * **SolarWM**: "SolarWM: Open Data and Scalable Training for Long-Horizon Video World Models", **`arxiv 2026.09`**. [[Paper](https://arxiv.org/abs/2609.02886)]
